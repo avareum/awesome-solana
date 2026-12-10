@@ -5,6 +5,11 @@
 ### Wallet
 - [Phantom Wallet](https://phantom.app/) A non-custodial, chrome extension, Solana crypto wallet
 
+  
+### Trading
+- [SolHorizon](https://solhorizon.github.io/) - Free, local-first Windows desktop Solana DEX scanner, RugCheck filter, and Google Gemini AI rotational trading bot with Paper Mode.
+
+
 ### Bridge
 - `Allbridge`: backed by `APYSwap` API 2022-Q1 Foundation: https://allbridge.io/
 - `Wormhole`: just release v2, (liquidity still not stable `BSC`↔︎`ETH`↔︎`SOL`): https://wormholebridge.com/#/transfer
